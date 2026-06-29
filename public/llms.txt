@@ -1,0 +1,9 @@
+# MEVA AI
+
+> AI copilot for monitoring & evaluation (M&E) of development and humanitarian projects. Upload project data and get insights, recommendations and an AI assistant.
+
+MEVA AI helps NGOs, UN agencies and ministries turn raw project data (CSV, Excel, JSON) into M&E decisions: automatic data quality reports, descriptive statistics, AI-generated insights and a conversational copilot grounded in the user's dataset.
+
+## Pages
+- [Home](/): Landing page with product overview and CTA.
+- [Sign in](/auth): Email/password and Google sign in to the app.
